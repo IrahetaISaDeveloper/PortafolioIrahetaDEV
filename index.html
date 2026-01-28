@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Web</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Iraheta<span>Dev</span></a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+   
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Hola, soy <span class="highlight">Desarrollador Creativo</span></h1>
+                <p class="hero-subtitle">Aprendiz entusiasta con pasión por el diseño web y el desarrollo frontend. Combinando creatividad con código para crear experiencias digitales únicas.</p>
+                <div class="hero-buttons">
+                    <a href="#proyectos" class="btn btn-primary">Ver Mis Proyectos</a>
+                    <a href="#contacto" class="btn btn-secondary">Contactar</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#sobre-mi"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    
+    <section class="about" id="sobre-mi">
+        <div class="container">
+            <h2 class="section-title">Sobre <span>Mí</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Soy un desarrollador Frontend y Backend en mi tercer año de bachillerato con un poco de enfoque creativo en el diseño de interfaces. Aunque mi experiencia profesional es casi nula, poseo una gran motivación para aprender y mejorar constantemente.</p>
+                    <p>Mi objetivo es crear sitios web visualmente atractivos, funcionales y con una excelente experiencia de usuario. Me encanta experimentar con nuevas tecnologías.</p>
+                    <div class="personal-info">
+                        <div class="info-item">
+                            <span class="info-label">Nombre:</span>
+                            <span class="info-value">Javier Iraheta</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Ubicación:</span>
+                            <span class="info-value">San Salvador, El Salvador</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Intereses:</span>
+                            <span class="info-value">Diseño UI/UX, Desarrollo Frontend, Desarrollo Backend, Base de Datos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="frame-content">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="frame-decoration"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="skills" id="habilidades">
+        <div class="container">
+            <h2 class="section-title">Mis <span>Habilidades</span></h2>
+            <p class="section-subtitle">Aunque estoy comenzando mi camino en el desarrollo web, he adquirido conocimientos en estas tecnologías:</p>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3 class="skill-title">HTML5</h3>
+                    <p class="skill-description">Estructura semántica y accesibilidad web.</p>
+                    <div class="skill-level">
+                        <div class="level-bar">
+                            <div class="level-progress" style="width: 85%"></div>
+                        </div>
+                        <span class="level-text">85%</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3 class="skill-title">CSS3</h3>
+                    <p class="skill-description">Estilos, responsive design y animaciones.</p>
+                    <div class="skill-level">
+                        <div class="level-bar">
+                            <div class="level-progress" style="width: 80%"></div>
+                        </div>
+                        <span class="level-text">80%</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3 class="skill-title">JavaScript</h3>
+                    <p class="skill-description">Interactividad y funcionalidades dinámicas.</p>
+                    <div class="skill-level">
+                        <div class="level-bar">
+                            <div class="level-progress" style="width: 70%"></div>
+                        </div>
+                        <span class="level-text">70%</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-figma    "></i>
+                    </div>
+                    <h3 class="skill-title">Diseño Creativo</h3>
+                    <p class="skill-description">UI/UX, Figma.</p>
+                    <div class="skill-level">
+                        <div class="level-bar">
+                            <div class="level-progress" style="width: 75%"></div>
+                        </div>
+                        <span class="level-text">75%</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="skill-title">Base de Datos</h3>
+                    <p class="skill-description">Oracle SQL developer, SQL Server SQL Management Studio, Mongo DB Mongo Compass.</p>
+                    <div class="skill-level">
+                        <div class="level-bar">
+                            <div class="level-progress" style="width: 75%"></div>
+                        </div>
+                        <span class="level-text">75%</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3 class="skill-title">Redes</h3>
+                    <p class="skill-description">Cableado Ethernet, Cisco Packet Tracer.</p>
+                    <div class="skill-level">
+                        <div class="level-bar">
+                            <div class="level-progress" style="width: 75%"></div>
+                        </div>
+                        <span class="level-text">85%</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-java"></i>
+                    </div>
+                    <h3 class="skill-title">Java</h3>
+                    <p class="skill-description">Programación orientada a Objetos, Intellij, Visual Studio IDE.</p>
+                    <div class="skill-level">
+                        <div class="level-bar">
+                            <div class="level-progress" style="width: 75%"></div>
+                        </div>
+                        <span class="level-text">85%</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class=" fa-brands fa-github"></i>
+                    </div>
+                    <h3 class="skill-title">Control de Versiones</h3>
+                    <p class="skill-description">Git & GitHub</p>
+                    <div class="skill-level">
+                        <div class="level-bar">
+                            <div class="level-progress" style="width: 75%"></div>
+                        </div>
+                        <span class="level-text">95%</span>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="learning-section">
+                <h3>Actualmente aprendiendo:</h3>
+                <div class="learning-tags">
+                    <span class="tag">React</span>
+                    <span class="tag">React Native</span>
+                    <span class="tag">Mongo DB</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="projects" id="proyectos">
+        <div class="container">
+            <h2 class="section-title">Mis <span>Proyectos</span></h2>
+            <p class="section-subtitle">Aunque mi experiencia es casi nula, estos son algunos proyectos que he creado para mis proecto EXPO y algunas practicas mias:</p>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-content">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">Ver Detalles</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">DeliciosOS</h3>
+                        <p class="project-description">Una aplicación de escritorio que buscaba solucionar el problema de las filas en los cafetines del ITR.</p>
+                        <div class="project-tech">
+                            <span>C#</span>
+                            <span>SQL</span>
+                            <span><a href="https://github.com/IrahetaISaDeveloper/PTC90-FINALIZADO.git">GitHub</a></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-content">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">Ver Detalles</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">App Movil SGMA</h3>
+                        <p class="project-description">Aplicación para la gestión de Mantenimiento Automotriz, ingreso y salida de vehiculos, gestión de usuarios,s entre otros.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                            <span>Andorid Studio</span>
+                            <span><a href="https://github.com/IrahetaISaDeveloper/MOVIL-SGMA.git">GitHub</a></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-content">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">Ver Detalles</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Web Administrativa SGMA </h3>
+                        <p class="project-description">Web administrativa para la gestión de Mantenimiento Automotriz.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>JS</span>
+                            <span>CSS</span>
+                            <span><a href="https://github.com/IrahetaISaDeveloper/SISWEB-SGMA.git">Github   </a></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="projects-note">
+                <p><i class="fas fa-lightbulb"></i> Estos son proyectos de práctica que demuestran mi capacidad de aprendizaje y creatividad. Estoy ansioso por trabajar en proyectos reales y ganar experiencia profesional.</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="contact" id="contacto">
+        <div class="container">
+            <h2 class="section-title">Contácta<span>me</span></h2>
+            <p class="section-subtitle">¿Interesado en trabajar conmigo o conocerme mejor? ¡No dudes en contactarme!</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>jairaheta71@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Ubicación</h3>
+                            <p>San Salvador, El Salvador</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Disponibilidad</h3>
+                            <p>Abierto a oportunidades de colaboración</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://github.com/IrahetaISaDeveloper" class="social-link"><i class="fab fa-github"></i></a>
+                        <!--<a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-codepen"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-behance"></i></a>-->
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Tu email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="Asunto" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Tu mensaje..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="currentYear"></span> Portafoliooo IrahetaDev. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
